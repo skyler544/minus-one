@@ -3,4 +3,4 @@ Description=Report a failed local minus-one build
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/logger --priority=daemon.err Local minus-one image build failed
+ExecStart=/usr/bin/logger --priority=daemon.err --tag=minus-one-build Local image build failed after four attempts
