@@ -1,8 +1,8 @@
 [Unit]
-Description=Update Flatpaks daily
+Description=Update Flatpaks weekly
 
 [Timer]
-OnCalendar=daily
+OnCalendar=weekly
 Persistent=true
 
 [Install]
