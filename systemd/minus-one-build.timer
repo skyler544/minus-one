@@ -4,6 +4,7 @@ Description=Build the local minus-one bootc image weekly
 [Timer]
 OnCalendar=weekly
 Persistent=true
+WakeSystem=true
 
 [Install]
 WantedBy=timers.target
