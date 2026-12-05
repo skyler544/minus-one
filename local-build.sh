@@ -26,6 +26,7 @@ common_build_options=(
     --network=host
     --build-arg "MINUS_ONE_BUILD_ID=$build_id"
     --security-opt=label=disable
+    --storage-opt=overlay.mountopt=nodev,metacopy=off,redirect_dir=off
 )
 
 base_build_options=(
